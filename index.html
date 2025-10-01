@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Endi O‘quv Markaz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50">
+
+  <!-- HEADER -->
+  <header class="bg-blue-900 text-white p-4 flex justify-between items-center shadow-lg">
+    <h1 class="text-2xl font-bold">📘 Endi O‘quv Markaz</h1>
+    <nav>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-yellow-400">Bosh sahifa</a></li>
+        <li><a href="#courses" class="hover:text-yellow-400">Kurslar</a></li>
+        <li><a href="#teachers" class="hover:text-yellow-400">O‘qituvchilar</a></li>
+        <li><a href="#register" class="hover:text-yellow-400">Ro‘yxatdan o‘tish</a></li>
+        <li><a href="#contact" class="hover:text-yellow-400">Aloqa</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="bg-gradient-to-r from-blue-900 to-yellow-500 text-white text-center py-24">
+    <h2 class="text-4xl font-bold mb-4">Kelajagingizni biz bilan quring!</h2>
+    <p class="text-lg mb-6">Ingliz tili, matematika va IT kurslari bilan bilimlaringizni rivojlantiring.</p>
+    <a href="#register" class="bg-red-600 px-6 py-3 rounded-lg text-white font-semibold shadow hover:bg-red-700">Ro‘yxatdan o‘ting</a>
+  </section>
+
+  <!-- COURSES -->
+  <section id="courses" class="py-16 text-center">
+    <h2 class="text-3xl font-bold mb-10">📚 Kurslarimiz</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-bold mb-3">Ingliz Tili</h3>
+        <p>Grammatikadan IELTS tayyorgacha.</p>
+      </div>
+      <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-bold mb-3">Matematika</h3>
+        <p>O‘quvchilar va abituriyentlar uchun maxsus darslar.</p>
+      </div>
+      <div class="bg-white shadow-lg rounded-xl p-6 hover:scale-105 transition">
+        <h3 class="text-xl font-bold mb-3">IT Kurslari</h3>
+        <p>Frontend, Backend va Full Stack dasturlash.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHERS -->
+  <section id="teachers" class="py-16 bg-gray-100 text-center">
+    <h2 class="text-3xl font-bold mb-10">👩‍🏫 O‘qituvchilarimiz</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://via.placeholder.com/150" alt="Teacher" class="w-32 h-32 mx-auto rounded-full mb-4">
+        <h3 class="text-xl font-bold">Azizbek</h3>
+        <p class="text-gray-600">Ingliz tili ustoz</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://via.placeholder.com/150" alt="Teacher" class="w-32 h-32 mx-auto rounded-full mb-4">
+        <h3 class="text-xl font-bold">Malika</h3>
+        <p class="text-gray-600">Matematika ustoz</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl transition">
+        <img src="https://via.placeholder.com/150" alt="Teacher" class="w-32 h-32 mx-auto rounded-full mb-4">
+        <h3 class="text-xl font-bold">Sardor</h3>
+        <p class="text-gray-600">IT ustoz</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER -->
+  <section id="register" class="py-16 text-center">
+    <h2 class="text-3xl font-bold mb-6">📝 Ro‘yxatdan o‘tish</h2>
+    <form class="max-w-md mx-auto bg-white p-6 rounded-xl shadow space-y-4">
+      <input type="text" placeholder="Ismingiz" class="w-full border p-3 rounded" required>
+      <input type="tel" placeholder="Telefon raqamingiz" class="w-full border p-3 rounded" required>
+      <select class="w-full border p-3 rounded">
+        <option>Kursni tanlang</option>
+        <option>Ingliz Tili</option>
+        <option>Matematika</option>
+        <option>IT Kurslari</option>
+      </select>
+      <button type="submit" class="w-full bg-blue-900 text-white p-3 rounded hover:bg-blue-700">Yuborish</button>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-16 bg-gray-100 text-center">
+    <h2 class="text-3xl font-bold mb-6">📞 Aloqa</h2>
+    <p>Telefon: +998 973010022</p>
+    <p>Manzil: Surxondaro,Uzun tuman</p>
+    <p>Telegram: <a href="https://t.me/firdav1sim" class="text-blue-700 font-semibold">Bizning bot</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-blue-900 text-white text-center p-4">
+    <p>© 2025 Endi O‘quv Markaz. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+</body>
+</html>
